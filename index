@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia de Currículo • William Cassiano</title>
+
+  <style>
+    :root{
+      --bg:#0f172a;
+      --bg-2:#111827;
+      --card:rgba(255,255,255,0.96);
+      --text:#1f2937;
+      --muted:#6b7280;
+      --shadow:0 18px 40px rgba(0,0,0,.22);
+      --panel:#f8fafc;
+      --stroke:#e5e7eb;
+      --accent:#0ea5b7;
+      --accent-dark:#0b7285;
+    }
+
+    *{ box-sizing:border-box; }
+
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+      background:linear-gradient(160deg,var(--bg),var(--bg-2));
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:flex-start;
+      min-height:100vh;
+      padding:28px 18px 40px;
+      color:white;
+    }
+
+    .profile-top{
+      display:flex;
+      justify-content:center;
+      margin-top:6px;
+      margin-bottom:14px;
+    }
+
+    .profile-top img{
+      width:128px;
+      height:128px;
+      object-fit:cover;
+      border-radius:50%;
+      border:4px solid rgba(255,255,255,.18);
+      box-shadow:0 10px 28px rgba(0,0,0,.28);
+      background:#d1d5db;
+    }
+
+    .card{
+      width:100%;
+      max-width:370px;
+      background:var(--card);
+      border-radius:30px;
+      box-shadow:var(--shadow);
+      padding:26px 22px 24px;
+      text-align:center;
+      color:var(--text);
+    }
+
+    .title{
+      font-size:28px;
+      font-weight:800;
+      margin:2px 0 6px;
+      line-height:1.1;
+    }
+
+    .name{
+      font-size:18px;
+      font-weight:700;
+      color:var(--accent-dark);
+      margin-bottom:6px;
+    }
+
+    .subtitle{
+      color:var(--muted);
+      margin:0 auto 18px;
+      font-size:14px;
+      line-height:1.55;
+      max-width:290px;
+    }
+
+    .section-label{
+      text-align:left;
+      font-size:12px;
+      font-weight:800;
+      color:#94a3b8;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      margin:18px 4px 10px;
+    }
+
+    .buttons{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    .btn{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      width:100%;
+      padding:15px 16px;
+      border-radius:16px;
+      background:white;
+      border:1px solid var(--stroke);
+      text-decoration:none;
+      color:var(--text);
+      font-weight:700;
+      font-size:15px;
+      transition:all .15s ease;
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      background:#f8fafc;
+      transform:translateY(-2px);
+    }
+
+    .btn-left{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      text-align:left;
+    }
+
+    .emoji{
+      font-size:18px;
+      width:22px;
+      text-align:center;
+      flex:0 0 22px;
+    }
+
+    .btn-text{
+      display:flex;
+      flex-direction:column;
+      gap:2px;
+      line-height:1.2;
+    }
+
+    .btn-text small{
+      color:var(--muted);
+      font-weight:600;
+      font-size:12px;
+    }
+
+    .subcard{
+      display:none;
+      margin-top:-4px;
+      padding:10px;
+      background:var(--panel);
+      border:1px solid var(--stroke);
+      border-radius:16px;
+    }
+
+    .subcard-inner{
+      background:#ffffff;
+      border:1px solid var(--stroke);
+      border-radius:14px;
+      padding:14px;
+      text-align:center;
+      font-size:14px;
+      line-height:1.55;
+      color:var(--text);
+    }
+
+    .subcard-title{
+      font-weight:800;
+      margin-bottom:6px;
+    }
+
+    .subcard-muted{
+      color:var(--muted);
+    }
+
+    .action-row{
+      display:flex;
+      gap:10px;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+
+    .action-btn,
+    .action-btn-secondary{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:12px 10px;
+      border-radius:14px;
+      background:white;
+      border:1px solid var(--stroke);
+      text-decoration:none;
+      color:var(--text);
+      font-weight:800;
+      font-size:14px;
+      transition:all .15s ease;
+      min-height:46px;
+    }
+
+    .action-btn{ flex:2; }
+    .action-btn-secondary{ flex:1; }
+
+    .action-btn:hover,
+    .action-btn-secondary:hover{
+      background:#f3f4f6;
+      transform:translateY(-1px);
+    }
+
+    .note{
+      margin-top:18px;
+      font-size:12px;
+      color:#94a3b8;
+      line-height:1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Troque pela sua foto -->
+  <div class="profile-top">
+    <img src="./minha-foto.jpg" alt="Foto de William Cassiano" />
+  </div>
+
+  <div class="card">
+    <div class="title">Guia de Currículo</div>
+    <div class="name">William de Lemos Cassiano</div>
+    <div class="subtitle">
+      Acesse meu currículo, formações, cursos, apresentações e portfólio em um só lugar.
+    </div>
+
+    <div class="section-label">Acesso rápido</div>
+    <div class="buttons">
+
+      <!-- Coloque aqui o link direto do PDF do currículo -->
+      <a class="btn" href="#" target="_blank" rel="noopener">
+        <span class="btn-left">
+          <span class="emoji">📄</span>
+          <span class="btn-text">
+            <span>Currículo em PDF</span>
+            <small>Versão principal para visualização</small>
+          </span>
+        </span>
+        <span>↗</span>
+      </a>
+
+      <!-- Coloque aqui o link direto da pasta Portfolio -->
+      <a class="btn" href="#" target="_blank" rel="noopener">
+        <span class="btn-left">
+          <span class="emoji">🗂️</span>
+          <span class="btn-text">
+            <span>Portfólio</span>
+            <small>Projetos, trabalhos e materiais</small>
+          </span>
+        </span>
+        <span>↗</span>
+      </a>
+
+      <!-- Coloque aqui o link direto da pasta Apresentações -->
+      <a class="btn" href="#" target="_blank" rel="noopener">
+        <span class="btn-left">
+          <span class="emoji">📊</span>
+          <span class="btn-text">
+            <span>Apresentações</span>
+            <small>Slides, defesas e materiais visuais</small>
+          </span>
+        </span>
+        <span>↗</span>
+      </a>
+
+      <!-- Coloque aqui o link direto da pasta Cursos -->
+      <a class="btn" href="#" target="_blank" rel="noopener">
+        <span class="btn-left">
+          <span class="emoji">🎓</span>
+          <span class="btn-text">
+            <span>Cursos</span>
+            <small>Certificados e capacitações</small>
+          </span>
+        </span>
+        <span>↗</span>
+      </a>
+
+      <!-- Coloque aqui o link direto da pasta Formação -->
+      <a class="btn" href="#" target="_blank" rel="noopener">
+        <span class="btn-left">
+          <span class="emoji">🏫</span>
+          <span class="btn-text">
+            <span>Formação</span>
+            <small>Histórico acadêmico e documentos</small>
+          </span>
+        </span>
+        <span>↗</span>
+      </a>
+
+      <div class="section-label">Mais informações</div>
+
+      <div class="btn" onclick="togglePanel('driveBox','contactBox')">
+        <span class="btn-left">
+          <span class="emoji">☁️</span>
+          <span class="btn-text">
+            <span>Drive completo</span>
+            <small>Pasta principal com todos os materiais</small>
+          </span>
+        </span>
+        <span>▾</span>
+      </div>
+
+      <div id="driveBox" class="subcard">
+        <div class="subcard-inner">
+          <div class="subcard-title">Pasta principal no Google Drive</div>
+          <div class="subcard-muted">
+            Nesta pasta estão organizados o currículo, portfólio, cursos, apresentações e documentos complementares.
+          </div>
+
+          <div class="action-row">
+            <a class="action-btn" href="https://drive.google.com/drive/folders/1qQLfcOaawXhKsflewnAfiI3rYgXETItX?usp=sharing" target="_blank" rel="noopener">
+              Abrir pasta
+            </a>
+            <a class="action-btn-secondary" href="https://drive.google.com/drive/folders/1qQLfcOaawXhKsflewnAfiI3rYgXETItX?usp=sharing" target="_blank" rel="noopener">
+              Link
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn" onclick="togglePanel('contactBox','driveBox')">
+        <span class="btn-left">
+          <span class="emoji">📬</span>
+          <span class="btn-text">
+            <span>Contato</span>
+            <small>Canais para falar comigo</small>
+          </span>
+        </span>
+        <span>▾</span>
+      </div>
+
+      <div id="contactBox" class="subcard">
+        <div class="subcard-inner">
+          <div class="subcard-title">Informações de contato</div>
+          <div class="subcard-muted">
+            Atualize abaixo com seus canais principais.
+          </div>
+
+          <div class="action-row">
+            <a class="action-btn" href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="action-btn-secondary" href="mailto:seuemail@exemplo.com">Email</a>
+          </div>
+
+          <div class="action-row">
+            <a class="action-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="action-btn-secondary" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      Substitua os links marcados com <strong>#</strong> pelos links reais de cada pasta ou arquivo no Google Drive.
+    </div>
+  </div>
+
+  <script>
+    function togglePanel(openId, closeId){
+      const openEl = document.getElementById(openId);
+      const closeEl = document.getElementById(closeId);
+
+      if (closeEl && closeEl.style.display === 'block') {
+        closeEl.style.display = 'none';
+      }
+
+      openEl.style.display = (openEl.style.display === 'block') ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
